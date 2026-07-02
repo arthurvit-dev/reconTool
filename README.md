@@ -18,21 +18,21 @@ publicamente pra esse tipo de prática. Escanear domínio de terceiros sem permi
 
 ## Demonstração:
 
---Inicialização
+--Inicialização:
 A ferramenta inicia identificando o alvo informado e preparando as etapas do reconhecimento.
 
 ![Inicialização da ferramenta](imagens/incializacao.png)
 
 ---
 
---Scan e análise
+--Scan e análise:
 Durante a execução são realizados o scan de portas e a análise dos principais headers de segurança HTTP.
 
 ![Scan e análise](imagens/scan_analise.png)
 
 ---
 
---Relatório gerado
+--Relatório gerado:
 Ao final, todas as informações coletadas são exportadas automaticamente para um arquivo JSON.
 
 ![Relatório JSON](imagens/resultado_json.png)
